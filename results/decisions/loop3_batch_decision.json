@@ -1,0 +1,571 @@
+{
+ "status": "decided",
+ "environment": {
+  "kaggle_image_git_commit": "e1dbc17d22696985bdb211f21528cdaa04c319f5",
+  "kaggle_image_build_date": "20261117-122508",
+  "python": "3.13.18",
+  "torch": "2.11.0+cpu",
+  "cuda": null,
+  "cudnn": null,
+  "device_name": "cpu"
+ },
+ "same_environment_as_iteration2": true,
+ "env_differences_from_iteration2": [],
+ "encoders": {
+  "dinov2_vits14": {
+   "b8": {
+    "verdict": "no support",
+    "reason": null,
+    "gain": -0.0004,
+    "threshold": 0.005,
+    "folds_up": 3,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "per_fold": {
+     "0": -0.0037,
+     "1": 0.0015,
+     "2": 0.0008,
+     "3": 0.0002,
+     "4": -0.0008
+    },
+    "gain_unrounded": -0.00040000000000002257,
+    "words": "Batch 8 did not score higher than the chosen batch on inner validation (DINOv2: gain -0.0004, higher in 3 of 5 folds).",
+    "words_margin": null,
+    "words_limits": "One seed. Learning rate not re-tuned for the smaller batch. Gains under 0.005 cannot be shown by this check."
+   },
+   "b4": {
+    "verdict": "no support",
+    "reason": null,
+    "gain": -0.003,
+    "threshold": 0.005,
+    "folds_up": 0,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "per_fold": {
+     "0": -0.0084,
+     "1": -0.0007,
+     "2": -0.0007,
+     "3": -0.0013,
+     "4": -0.0038
+    },
+    "gain_unrounded": -0.002980000000000027,
+    "words": "Batch 4 did not score higher than the chosen batch on inner validation (DINOv2: gain -0.0030, higher in 0 of 5 folds).",
+    "words_margin": null,
+    "words_limits": "One seed. Learning rate not re-tuned for the smaller batch. Gains under 0.005 cannot be shown by this check."
+   }
+  },
+  "convnext_tiny": {
+   "b8": {
+    "verdict": "no support",
+    "reason": null,
+    "gain": -0.0014,
+    "threshold": 0.005,
+    "folds_up": 1,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "per_fold": {
+     "0": -0.002,
+     "1": -0.0011,
+     "2": 0.0015,
+     "3": -0.0009,
+     "4": -0.0043
+    },
+    "gain_unrounded": -0.0013600000000000057,
+    "words": "Batch 8 did not score higher than the chosen batch on inner validation (ConvNeXt-T: gain -0.0014, higher in 1 of 5 folds).",
+    "words_margin": null,
+    "words_limits": "One seed. Learning rate not re-tuned for the smaller batch. Gains under 0.005 cannot be shown by this check."
+   },
+   "b4": {
+    "verdict": "no support",
+    "reason": null,
+    "gain": -0.0048,
+    "threshold": 0.005,
+    "folds_up": 1,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "per_fold": {
+     "0": -0.0072,
+     "1": -0.0026,
+     "2": 0.0006,
+     "3": -0.0046,
+     "4": -0.0104
+    },
+    "gain_unrounded": -0.0048399999999999554,
+    "words": "Batch 4 did not score higher than the chosen batch on inner validation (ConvNeXt-T: gain -0.0048, higher in 1 of 5 folds).",
+    "words_margin": null,
+    "words_limits": "One seed. Learning rate not re-tuned for the smaller batch. Gains under 0.005 cannot be shown by this check."
+   }
+  }
+ },
+ "units": {
+  "dinov2_vits14_f0": {
+   "batch_chosen": 33,
+   "stage_a_best_inner_score": 0.7249,
+   "bc": {
+    "inner_score": 0.7243,
+    "E": 4,
+    "steps_per_epoch": 30,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7206,
+    "E": 3,
+    "steps_per_epoch": 125,
+    "step_ratio": 4.09,
+    "minus_bc": -0.0037
+   },
+   "b4": {
+    "inner_score": 0.7159,
+    "E": 3,
+    "steps_per_epoch": 255,
+    "step_ratio": 8.16,
+    "minus_bc": -0.0084
+   },
+   "bc_minus_stage_a": -0.0006,
+   "bc_reproduces_stage_a": true
+  },
+  "dinov2_vits14_f1": {
+   "batch_chosen": 16,
+   "stage_a_best_inner_score": 0.7419,
+   "bc": {
+    "inner_score": 0.7419,
+    "E": 4,
+    "steps_per_epoch": 185,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7434,
+    "E": 4,
+    "steps_per_epoch": 370,
+    "step_ratio": 2.0,
+    "minus_bc": 0.0015
+   },
+   "b4": {
+    "inner_score": 0.7412,
+    "E": 4,
+    "steps_per_epoch": 740,
+    "step_ratio": 3.99,
+    "minus_bc": -0.0007
+   },
+   "bc_minus_stage_a": 0.0,
+   "bc_reproduces_stage_a": true
+  },
+  "dinov2_vits14_f2": {
+   "batch_chosen": 16,
+   "stage_a_best_inner_score": 0.7362,
+   "bc": {
+    "inner_score": 0.7364,
+    "E": 7,
+    "steps_per_epoch": 190,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7372,
+    "E": 6,
+    "steps_per_epoch": 380,
+    "step_ratio": 2.0,
+    "minus_bc": 0.0008
+   },
+   "b4": {
+    "inner_score": 0.7357,
+    "E": 5,
+    "steps_per_epoch": 755,
+    "step_ratio": 3.99,
+    "minus_bc": -0.0007
+   },
+   "bc_minus_stage_a": 0.0002,
+   "bc_reproduces_stage_a": true
+  },
+  "dinov2_vits14_f3": {
+   "batch_chosen": 16,
+   "stage_a_best_inner_score": 0.7435,
+   "bc": {
+    "inner_score": 0.7433,
+    "E": 4,
+    "steps_per_epoch": 190,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7435,
+    "E": 4,
+    "steps_per_epoch": 385,
+    "step_ratio": 2.0,
+    "minus_bc": 0.0002
+   },
+   "b4": {
+    "inner_score": 0.742,
+    "E": 4,
+    "steps_per_epoch": 765,
+    "step_ratio": 3.99,
+    "minus_bc": -0.0013
+   },
+   "bc_minus_stage_a": -0.0002,
+   "bc_reproduces_stage_a": true
+  },
+  "dinov2_vits14_f4": {
+   "batch_chosen": 16,
+   "stage_a_best_inner_score": 0.7368,
+   "bc": {
+    "inner_score": 0.7368,
+    "E": 4,
+    "steps_per_epoch": 185,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.736,
+    "E": 3,
+    "steps_per_epoch": 375,
+    "step_ratio": 2.0,
+    "minus_bc": -0.0008
+   },
+   "b4": {
+    "inner_score": 0.733,
+    "E": 3,
+    "steps_per_epoch": 745,
+    "step_ratio": 3.99,
+    "minus_bc": -0.0038
+   },
+   "bc_minus_stage_a": 0.0,
+   "bc_reproduces_stage_a": true
+  },
+  "convnext_tiny_f0": {
+   "batch_chosen": 33,
+   "stage_a_best_inner_score": 0.7256,
+   "bc": {
+    "inner_score": 0.7265,
+    "E": 5,
+    "steps_per_epoch": 30,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7245,
+    "E": 4,
+    "steps_per_epoch": 125,
+    "step_ratio": 4.09,
+    "minus_bc": -0.002
+   },
+   "b4": {
+    "inner_score": 0.7193,
+    "E": 4,
+    "steps_per_epoch": 255,
+    "step_ratio": 8.16,
+    "minus_bc": -0.0072
+   },
+   "bc_minus_stage_a": 0.0009,
+   "bc_reproduces_stage_a": true
+  },
+  "convnext_tiny_f1": {
+   "batch_chosen": 16,
+   "stage_a_best_inner_score": 0.7497,
+   "bc": {
+    "inner_score": 0.7463,
+    "E": 7,
+    "steps_per_epoch": 185,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7452,
+    "E": 4,
+    "steps_per_epoch": 370,
+    "step_ratio": 2.0,
+    "minus_bc": -0.0011
+   },
+   "b4": {
+    "inner_score": 0.7437,
+    "E": 5,
+    "steps_per_epoch": 740,
+    "step_ratio": 3.99,
+    "minus_bc": -0.0026
+   },
+   "bc_minus_stage_a": -0.0034,
+   "bc_reproduces_stage_a": true
+  },
+  "convnext_tiny_f2": {
+   "batch_chosen": 16,
+   "stage_a_best_inner_score": 0.7466,
+   "bc": {
+    "inner_score": 0.7459,
+    "E": 7,
+    "steps_per_epoch": 190,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7474,
+    "E": 6,
+    "steps_per_epoch": 380,
+    "step_ratio": 2.0,
+    "minus_bc": 0.0015
+   },
+   "b4": {
+    "inner_score": 0.7465,
+    "E": 5,
+    "steps_per_epoch": 755,
+    "step_ratio": 3.99,
+    "minus_bc": 0.0006
+   },
+   "bc_minus_stage_a": -0.0007,
+   "bc_reproduces_stage_a": true
+  },
+  "convnext_tiny_f3": {
+   "batch_chosen": 27,
+   "stage_a_best_inner_score": 0.7522,
+   "bc": {
+    "inner_score": 0.7522,
+    "E": 4,
+    "steps_per_epoch": 115,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.7513,
+    "E": 3,
+    "steps_per_epoch": 385,
+    "step_ratio": 3.36,
+    "minus_bc": -0.0009
+   },
+   "b4": {
+    "inner_score": 0.7476,
+    "E": 2,
+    "steps_per_epoch": 765,
+    "step_ratio": 6.72,
+    "minus_bc": -0.0046
+   },
+   "bc_minus_stage_a": 0.0,
+   "bc_reproduces_stage_a": true
+  },
+  "convnext_tiny_f4": {
+   "batch_chosen": 23,
+   "stage_a_best_inner_score": 0.746,
+   "bc": {
+    "inner_score": 0.7463,
+    "E": 4,
+    "steps_per_epoch": 130,
+    "step_ratio": 1.0,
+    "minus_bc": null
+   },
+   "b8": {
+    "inner_score": 0.742,
+    "E": 3,
+    "steps_per_epoch": 375,
+    "step_ratio": 2.87,
+    "minus_bc": -0.0043
+   },
+   "b4": {
+    "inner_score": 0.7359,
+    "E": 3,
+    "steps_per_epoch": 745,
+    "step_ratio": 5.73,
+    "minus_bc": -0.0104
+   },
+   "bc_minus_stage_a": 0.0003,
+   "bc_reproduces_stage_a": true
+  }
+ },
+ "by_chosen_batch": {
+  "descriptive": true,
+  "note": "no verdict from this split; for a unit above the floor batch 8 or 4 is a larger change",
+  "b8": {
+   "chosen_on_floor": {
+    "units": [
+     "dinov2_vits14_f1",
+     "dinov2_vits14_f2",
+     "dinov2_vits14_f3",
+     "dinov2_vits14_f4",
+     "convnext_tiny_f1",
+     "convnext_tiny_f2"
+    ],
+    "mean_minus_bc": 0.0004,
+    "units_up": [
+     "dinov2_vits14_f1",
+     "dinov2_vits14_f2",
+     "dinov2_vits14_f3",
+     "convnext_tiny_f2"
+    ]
+   },
+   "chosen_above_floor": {
+    "units": [
+     "dinov2_vits14_f0",
+     "convnext_tiny_f0",
+     "convnext_tiny_f3",
+     "convnext_tiny_f4"
+    ],
+    "mean_minus_bc": -0.0027,
+    "units_up": []
+   }
+  },
+  "b4": {
+   "chosen_on_floor": {
+    "units": [
+     "dinov2_vits14_f1",
+     "dinov2_vits14_f2",
+     "dinov2_vits14_f3",
+     "dinov2_vits14_f4",
+     "convnext_tiny_f1",
+     "convnext_tiny_f2"
+    ],
+    "mean_minus_bc": -0.0014,
+    "units_up": [
+     "convnext_tiny_f2"
+    ]
+   },
+   "chosen_above_floor": {
+    "units": [
+     "dinov2_vits14_f0",
+     "convnext_tiny_f0",
+     "convnext_tiny_f3",
+     "convnext_tiny_f4"
+    ],
+    "mean_minus_bc": -0.0076,
+    "units_up": []
+   }
+  }
+ },
+ "bc_reproduces_stage_a": true,
+ "bc_minus_stage_a": {
+  "descriptive": true,
+  "used_in_rule": false,
+  "tolerance": 0.006,
+  "tolerance_source": "2 s; the same check on trial 0 (base0 minus Stage A's trial 0) gave at most 0.0018",
+  "what": "bc minus Stage A's best inner score per unit: same configuration, seeds and inner rows",
+  "mean": -0.0003,
+  "max_abs_difference": 0.0034,
+  "units_checked": [
+   "convnext_tiny_f0",
+   "convnext_tiny_f1",
+   "convnext_tiny_f2",
+   "convnext_tiny_f3",
+   "convnext_tiny_f4",
+   "dinov2_vits14_f0",
+   "dinov2_vits14_f1",
+   "dinov2_vits14_f2",
+   "dinov2_vits14_f3",
+   "dinov2_vits14_f4"
+  ],
+  "units_outside": [],
+  "units_outside_difference": {},
+  "reproduces": true,
+  "cause": "T4 (Stage A) against CPU (bc): dropout random stream and arithmetic; a small negative mean is expected from selection among 30 trials",
+  "consequence": "none for the rule: the verdict is still given, because b8 and b4 are compared with bc by the same code on the same image; a unit outside is listed and the slide says so",
+  "words": null
+ },
+ "rule": "it2b batch-floor rule (n13.decide_batch): iteration 2's keep rule, base = the bc arm",
+ "plan": "it2b_batch_floor_r1.md: the batch-floor check, declared before the run, added after the results",
+ "declaration": "it2b_batch_floor_r2.md: r2, after review r1; the arms ran at ARM_COMMIT, the decide step later",
+ "added_after_results": true,
+ "decided_from": "inner validation scores only (R4, R5); no test-fold number exists for these arms",
+ "min_gain": 0.005,
+ "s": 0.0030053470866292895,
+ "s_declared": 0.003,
+ "s_source": "iteration 2: sample SD of the 10 null minus base0 differences (defaults, batch 48, seeds 0 and 100)",
+ "threshold": 0.005,
+ "threshold_unrounded": 0.005,
+ "arms": {
+  "bc": {
+   "steps": [
+    "n13_bc"
+   ],
+   "config": {
+    "batch_size": "chosen"
+   },
+   "units_finished": [
+    "convnext_tiny_f0",
+    "convnext_tiny_f1",
+    "convnext_tiny_f2",
+    "convnext_tiny_f3",
+    "convnext_tiny_f4",
+    "dinov2_vits14_f0",
+    "dinov2_vits14_f1",
+    "dinov2_vits14_f2",
+    "dinov2_vits14_f3",
+    "dinov2_vits14_f4"
+   ]
+  },
+  "b8": {
+   "steps": [
+    "n13_b8"
+   ],
+   "config": {
+    "batch_size": 8
+   },
+   "units_finished": [
+    "convnext_tiny_f0",
+    "convnext_tiny_f1",
+    "convnext_tiny_f2",
+    "convnext_tiny_f3",
+    "convnext_tiny_f4",
+    "dinov2_vits14_f0",
+    "dinov2_vits14_f1",
+    "dinov2_vits14_f2",
+    "dinov2_vits14_f3",
+    "dinov2_vits14_f4"
+   ]
+  },
+  "b4": {
+   "steps": [
+    "n13_b4"
+   ],
+   "config": {
+    "batch_size": 4
+   },
+   "units_finished": [
+    "convnext_tiny_f0",
+    "convnext_tiny_f1",
+    "convnext_tiny_f2",
+    "convnext_tiny_f3",
+    "convnext_tiny_f4",
+    "dinov2_vits14_f0",
+    "dinov2_vits14_f1",
+    "dinov2_vits14_f2",
+    "dinov2_vits14_f3",
+    "dinov2_vits14_f4"
+   ]
+  }
+ },
+ "same_knee_commit": true,
+ "knee_commits": [
+  "39c3c6fc7626e047ed643d5253e8ce9e662302af"
+ ],
+ "arm_commit_declared": "39c3c6fc7626e047ed643d5253e8ce9e662302af",
+ "knee_commit_is_declared": true,
+ "chosen_ref_checked": true,
+ "leakage_assertion_passed": true,
+ "replaced_runs": {},
+ "limits": [
+  "one seed (0); one setting changed at the chosen point, not a new search",
+  "the learning rate is not rescaled or re-tuned: a smaller batch is also more optimiser steps (step_ratio)",
+  "gains under 0.005 cannot be shown by this check",
+  "four comparisons (2 arms x 2 encoders) against one base, no correction",
+  "s was measured on the default configuration at batch 48, not at batch 8 or 4",
+  "if s is too small at batch 4, 'the floor mattered' is called too easily: the error is toward admitting an open edge, not toward closing it"
+ ],
+ "decide_commit": "b0da7b78604687849d99374b01f2f92146127a32",
+ "decide_tree_clean": true
+}

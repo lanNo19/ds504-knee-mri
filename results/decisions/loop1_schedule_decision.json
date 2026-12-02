@@ -1,0 +1,120 @@
+{
+ "arms": {
+  "a1": {
+   "heads_sha16": {
+    "convnext_tiny": {
+     "fold_0": "611e69d2ca477f8c",
+     "fold_1": "0c6046ddb6fb27ad",
+     "fold_2": "7a50b5dcb57b13a4",
+     "fold_3": "04f9b828a7c20c95",
+     "fold_4": "1c623221d1b5a844"
+    },
+    "dinov2_vits14": {
+     "fold_0": "959661c9e839da01",
+     "fold_1": "7f80983174d8e1fe",
+     "fold_2": "89e21a1489bb4048",
+     "fold_3": "9273633012813623",
+     "fold_4": "3bb249b78af2ae73"
+    }
+   },
+   "steps": [
+    "n13_a1"
+   ]
+  },
+  "base0": {
+   "heads_sha16": {
+    "convnext_tiny": {
+     "fold_0": "d9ac519de29a2ffb",
+     "fold_1": "35ff6abf6771429e",
+     "fold_2": "ebe818f379f2d17d",
+     "fold_3": "e24c2c67fa66c6f2",
+     "fold_4": "fec0a6c737a8cf42"
+    },
+    "dinov2_vits14": {
+     "fold_0": "249a7286565ab026",
+     "fold_1": "a0eb3644b0ee1513",
+     "fold_2": "face6e16e303210f",
+     "fold_3": "c7ce027388f07c48",
+     "fold_4": "e354fd5df6e3caac"
+    }
+   },
+   "steps": [
+    "n13_base0"
+   ]
+  },
+  "null": {
+   "heads_sha16": {
+    "convnext_tiny": {
+     "fold_0": "8755e78b1ea95f7f",
+     "fold_1": "35ff6abf6771429e",
+     "fold_2": "ebe818f379f2d17d",
+     "fold_3": "e24c2c67fa66c6f2",
+     "fold_4": "94be07fa1de5b1b1"
+    },
+    "dinov2_vits14": {
+     "fold_0": "11b4fbc0867162a7",
+     "fold_1": "e7437cbdb44ca759",
+     "fold_2": "2615d42fede985c8",
+     "fold_3": "095a386b391e8404",
+     "fold_4": "22cc9811338abb51"
+    }
+   },
+   "steps": [
+    "n13_null"
+   ]
+  }
+ },
+ "decided_from": "inner validation scores only (R4, R5)",
+ "encoders": {
+  "convnext_tiny": {
+   "folds_up": 0,
+   "gain": -0.0068,
+   "gain_unrounded": -0.0068400000000000015,
+   "keep": false,
+   "per_fold": {
+    "0": -0.008,
+    "1": -0.0073,
+    "2": -0.0062,
+    "3": -0.0068,
+    "4": -0.0059
+   },
+   "s": 0.0030053470866292895,
+   "threshold": 0.005
+  },
+  "dinov2_vits14": {
+   "folds_up": 0,
+   "gain": -0.0064,
+   "gain_unrounded": -0.006439999999999979,
+   "keep": false,
+   "per_fold": {
+    "0": -0.0072,
+    "1": -0.0073,
+    "2": -0.0043,
+    "3": -0.0071,
+    "4": -0.0063
+   },
+   "s": 0.0030053470866292895,
+   "threshold": 0.005
+  }
+ },
+ "environment": {
+  "cuda": null,
+  "cudnn": null,
+  "device_name": "cpu",
+  "kaggle_image_build_date": "20261117-122508",
+  "kaggle_image_git_commit": "e1dbc17d22696985bdb211f21528cdaa04c319f5",
+  "python": "3.13.18",
+  "torch": "2.11.0+cpu"
+ },
+ "min_gain": 0.005,
+ "n_null": 10,
+ "null_mean": -0.0012100000000000223,
+ "null_mean_se": 0.0009503741953099925,
+ "rule": "plan r3, A1 keep rule (n13.decide)",
+ "s": 0.0030053470866292895,
+ "s_divisor": "n - 1 (sample SD)",
+ "same_knee_commit": true,
+ "status": "decided",
+ "threshold": 0.005,
+ "threshold_unrounded": 0.005
+}
