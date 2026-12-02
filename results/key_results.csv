@@ -1,0 +1,22 @@
+stage,quantity,convnext_tiny,dinov2_vits14,note
+iteration 1,unseen-site macro AUC (fold-stratified; primary),0.715,0.694,5 outer folds grouped by report-language site group
+iteration 1,unseen-site macro AUC (mean of fold macros),0.750,0.742,target 0.78: missed
+iteration 1,macro AUC on the 58 expert-labelled studies,0.752,0.732,target 0.85: missed
+iteration 1,seen-to-unseen loss,0.059,0.073,
+iteration 1,tuning gain over the default head,0.003,0.002,inside seed noise
+iteration 1,unseen-site cost in the English group (upper bound),0.065,0.079,
+iteration 1,H1: DINOv2 minus ConvNeXt-T,,,"-0.021 [-0.053, +0.010]: inconclusive"
+iteration 1,"H1, language x vendor groups",,,"-0.017 [-0.056, +0.022]: inconclusive"
+iteration 1,H2: difference in seen-to-unseen loss,,,"+0.014 [-0.006, +0.034]: inconclusive"
+iteration 1,H3: scanner tags only (LightGBM),,,"0.506 [0.490, 0.517]: not supported"
+iteration 1,control: supervised ViT-S/16 (fold-stratified),,,0.716
+iteration 1,report-derived labels vs the 58 expert studies (macro AUC),,,0.892
+iteration 1,share of normal studies flagged at 95% sensitivity,,,"8% [6%, 11%]"
+iteration 1,calibration error (ECE),,,0.256
+loop 1 (8-epoch schedule),inner-validation change vs 30 epochs,-0.0068,-0.0064,not kept; one seed
+loop 2 (train last 3 blocks),inner-validation change vs frozen,-0.0075,+0.0072,kept for DINOv2 only (higher in 4 of 5 folds); one seed
+loop 2 (rate extension),mean inner-validation macro AUC by encoder rate,,,"2e-5 0.7652, 8e-5 0.7895, 3.2e-4 0.8129, 1.28e-3 0.8071; fold 0 picks 1.28e-3"
+loop 2 (final model),unseen-site macro AUC (development; likely optimistic),,0.779,"fold-stratified; mean of fold macros 0.806"
+loop 3 (batch size 8 / 4),inner-validation change vs chosen batch,-0.0014 / -0.0048,-0.0004 / -0.0030,not higher
+loop 3 (16 / 8 / 4 slices per plane),inner-validation change vs 32 slices,-0.0031 / -0.0148 / -0.0278,-0.0051 / -0.0116 / -0.0261,fewer slices cost
+loop 3 (dropout 0.6 / 0.7),inner-validation change vs chosen dropout,-0.0003 / -0.0002,-0.0001 / -0.0008,no difference shown

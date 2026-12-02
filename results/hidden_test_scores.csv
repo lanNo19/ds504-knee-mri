@@ -1,0 +1,10 @@
+notebook,model,private_auc,public_auc
+knee-n10-canary,no model: predicts the training prevalence (decode check),0.500,0.500
+knee-n10,"iteration 1: DINOv2 ViT-S/14, frozen, tuned head",0.797,0.814
+knee-n10-convnext,"iteration 1: ConvNeXt-T, frozen, tuned head",0.810,0.828
+knee-n10-a1,"loop 1: DINOv2, 8-epoch schedule, default head (not kept)",0.766,0.796
+knee-n10-convnext-a1,"loop 1: ConvNeXt-T, 8-epoch schedule, default head (not kept)",0.786,0.800
+knee-n10-base0,"loop 1: DINOv2, 30-epoch schedule, default head",0.789,0.812
+knee-n10-convnext-base0,"loop 1: ConvNeXt-T, 30-epoch schedule, default head",0.802,0.816
+knee-n10-blite,"loop 2: DINOv2, last 3 blocks trained, encoder rate 8e-5",0.863,0.874
+knee-n10-blite-x,"loop 2, rate extension: DINOv2, last 3 blocks trained, encoder rate 1.28e-3 (fold 0) and 3.2e-4 (folds 1-4); final model",0.894,0.912
